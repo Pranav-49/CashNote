@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "436750133522",
+    "project_id": "cash-note-1c32f",
+    "storage_bucket": "cash-note-1c32f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:436750133522:android:db5c8488ca14da8efc6bcb",
+        "android_client_info": {
+          "package_name": "com.pranav.cash_note"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyqNi85S9Zp_TNRgwJbOlJgYQuTiSv-cM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
